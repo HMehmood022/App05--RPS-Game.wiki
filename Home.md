@@ -55,12 +55,19 @@ replying with n takes the user back to the menu.
 ![image](https://github.com/HMehmood022/App05--RPS-Game/assets/114756188/0398b124-e1aa-4539-af9a-5edf55b9d7f1)
 
 
-
-
-
 ### Video demonstration:
 
 https://youtu.be/_9GyhUa0W9c
+
+## Evaluation
+
+In this section I shall evaluate my game as a whole.
+
+1. If I were to re-develop the game in future, I would make changes such as including the usage of windows forms to create a GUI.
+2. I would also like to include a high score table.
+3. I could create a 2 player version of the game.
+4. I could create a web version.
+5. I could perhaps clean up my code better
 
 
 
